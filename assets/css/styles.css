@@ -468,6 +468,9 @@ td.what { font-weight: 500; color: var(--ink); }
 .slot__time { font-variant-numeric: tabular-nums; font-weight: 650; color: var(--ink); font-size: .95rem; padding-top: 1px; }
 .slot__body h4 { margin-bottom: 4px; color: var(--ink); }
 .slot__body p { font-size: .92rem; color: var(--ink-3); }
+.slot__papers { list-style: none; padding: 0; margin-top: 8px; font-size: .9rem; color: var(--ink-3); }
+.slot__papers li { padding: 4px 0; }
+.slot__papers b { color: var(--ink); font-weight: 600; }
 .slot__tag { display: inline-block; font-size: .67rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 6px; }
 .slot--cvpath .slot__tag { color: var(--cvpath); }
 .slot--neuro .slot__tag { color: var(--neuro); }

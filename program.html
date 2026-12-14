@@ -106,7 +106,7 @@
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Program</nav>
         <span class="eyebrow">The day</span>
         <h1>Full-day program</h1>
-        <p class="lead">CVPath in the morning, including the OWL challenge session; the joint panel straight after lunch; Vision4Neuro in the afternoon; one combined poster session; shared opening, awards and closing.</p>
+        <p class="lead">A shared opening keynote, then CVPath in the morning, including the OWL challenge session; the joint panel straight after lunch; Vision4Neuro in the afternoon; one combined poster session; awards and closing.</p>
         <div class="badge-row mt-m">
           <span class="badge badge--brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> January 4, 2027</span>
           <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Disney Springs, Lake Buena Vista, Florida, USA</span>
@@ -124,41 +124,56 @@
         </div>
         <div class="timeline">
           <article class="slot slot--joint" data-track="joint">
-            <p class="slot__time">08:45–09:00</p>
+            <p class="slot__time">08:30–08:45</p>
             <div class="slot__body">
               <span class="slot__tag">Joint</span>
               <h4>Welcome and opening remarks</h4>
               <p>Organizers of both tracks introduce the day, the two calls for papers and the shared sessions.</p>
             </div>
           </article>
-          <article class="slot slot--cvpath" data-track="cvpath">
-            <p class="slot__time">09:00–09:30</p>
+          <article class="slot slot--joint" data-track="joint">
+            <p class="slot__time">08:45–09:15</p>
             <div class="slot__body">
-              <span class="slot__tag">CVPath</span>
-              <h4>Invited talk I</h4>
+              <span class="slot__tag">Joint</span>
+              <h4>Opening keynote: Vince D. Calhoun</h4>
+              <p>Georgia State University, Georgia Tech and Emory. Multimodal neuroimaging fusion and deep learning for population-scale modelling of brain disorders.</p>
             </div>
           </article>
           <article class="slot slot--cvpath" data-track="cvpath">
-            <p class="slot__time">09:30–10:30</p>
+            <p class="slot__time">09:15–09:45</p>
+            <div class="slot__body">
+              <span class="slot__tag">CVPath</span>
+              <h4>Invited talk: Salma Dammak</h4>
+              <p>Radboudumc. Weakly-supervised learning with foundation models on large-scale data.</p>
+            </div>
+          </article>
+          <article class="slot slot--cvpath" data-track="cvpath">
+            <p class="slot__time">09:45–10:45</p>
             <div class="slot__body">
               <span class="slot__tag">CVPath</span>
               <h4>Oral session I</h4>
-              <p>Four regular papers, 15 minutes each including questions.</p>
+              <p>15 minutes per paper, including questions.</p>
+              <ul class="slot__papers">
+                <li><b>Stable Scores, Unstable Decisions: Object-Level Predictive Multiplicity in Clinical Microscopy and Computational Pathology</b> &mdash; Malek Rababa, Nisrein Rababa, Khaled R. Ahmed</li>
+                <li><b>Which Slides to Label? Choosing Training Slides and Planning Random Validation Samples for Pathology AI</b> &mdash; Devansh Lalwani, Swapnil Bhat, Maulik Shah, Venkat Anand Reddy Shoda</li>
+                <li><b>Auditing Liver Fibrosis Staging under Scanner Shift</b> &mdash; Asmita Yuki Pritha, Shu Hu, Xin Wang</li>
+                <li><b>Color Sensitivity for Error Screening in Colorectal Tissue Classification: A Fixed-Classifier Study</b> &mdash; Tianyi Yu</li>
+              </ul>
             </div>
           </article>
           <article class="slot slot--break" data-track="break">
-            <p class="slot__time">10:30–11:00</p>
+            <p class="slot__time">10:45–11:00</p>
             <div class="slot__body">
               <span class="slot__tag">Break</span>
               <h4>Coffee break</h4>
-              <p>Posters go up for the combined afternoon session.</p>
             </div>
           </article>
           <article class="slot slot--cvpath" data-track="cvpath">
             <p class="slot__time">11:00–11:30</p>
             <div class="slot__body">
               <span class="slot__tag">CVPath</span>
-              <h4>Invited talk II</h4>
+              <h4>Invited talk: Matthew J. Cecchini (via Zoom)</h4>
+              <p>Western University and London Health Sciences Centre. Clinical adoption of AI in diagnostic pathology.</p>
             </div>
           </article>
           <article class="slot slot--cvpath" data-track="cvpath">
@@ -166,7 +181,7 @@
             <div class="slot__body">
               <span class="slot__tag">CVPath</span>
               <h4>OWL challenge session</h4>
-              <p>Challenge overview, results and analysis, presentations by the top-ranking teams. See the <a href="challenge.html">challenge page</a>.</p>
+              <p>Challenge overview, announcement of the results, and talks by challenge participants. See the <a href="challenge.html">challenge page</a>.</p>
             </div>
           </article>
           <article class="slot slot--break" data-track="break">
@@ -174,7 +189,6 @@
             <div class="slot__body">
               <span class="slot__tag">Break</span>
               <h4>Lunch</h4>
-              
             </div>
           </article>
           <article class="slot slot--joint" data-track="joint">
@@ -182,14 +196,15 @@
             <div class="slot__body">
               <span class="slot__tag">Joint</span>
               <h4>Panel: robustness, generalization and clinical readiness</h4>
-              <p>Panelists from both communities on what counts as evidence that a model is ready for clinical use, across whole-slide imaging and neural decoding.</p>
+              <p>Panelists from both communities on what counts as evidence that a model is ready for clinical use, across whole-slide imaging and neural decoding. With Walter J. Scheirer, Iman Dehzangi, Salma Dammak and Khrystyna Faryna.</p>
             </div>
           </article>
           <article class="slot slot--neuro" data-track="neuro">
             <p class="slot__time">14:30–15:00</p>
             <div class="slot__body">
               <span class="slot__tag">Vision4Neuro</span>
-              <h4>Invited talk III</h4>
+              <h4>Invited talk: Gil Salu</h4>
+              <p>New College of Florida. Friends, Fake Friends, and the Brain: Conflict Responses to Familiar Face and Voice Swaps in Brain-Aligned Multimodal Models.</p>
             </div>
           </article>
           <article class="slot slot--joint" data-track="joint cvpath neuro">
@@ -197,7 +212,7 @@
             <div class="slot__body">
               <span class="slot__tag">Joint</span>
               <h4>Combined poster session and coffee</h4>
-              <p>Posters from both tracks in one room: regular papers, short papers and extended abstracts, plus challenge entries.</p>
+              <p>Posters of all accepted papers from both tracks in the WACV exhibit hall: regular papers, short papers and extended abstracts, plus OWL challenge entries.</p>
             </div>
           </article>
           <article class="slot slot--neuro" data-track="neuro">
@@ -205,14 +220,21 @@
             <div class="slot__body">
               <span class="slot__tag">Vision4Neuro</span>
               <h4>Oral session II</h4>
-              <p>Four regular papers, 15 minutes each including questions.</p>
+              <p>15 minutes per paper, including questions.</p>
+              <ul class="slot__papers">
+                <li><b>PsyDrift: Psychiatric Anomaly Detection via Healthy-Reference Latent Diffusion on Functional Brain Connectomes</b> &mdash; Yasaman Mohammadpour, Pouya Shaeri, Ariane Middel</li>
+                <li><b>Counting Ink: What an Autism Scanpath-Image Benchmark Measures</b> &mdash; Hyunjun Yi, Bryan Bu, June Young Kim, Raiyan Mazhar</li>
+                <li><b>Choices, Not Coverage: What Rat and Human Decisions Add to OOD Navigation, Forgetting and Vision–Language–Action Geometry</b> &mdash; Muhammad Y Hakami</li>
+                <li><b>EfficientMTNet: An Ultra-Lightweight Multi-Task Network for Joint Brain Tumor Classification and Segmentation</b> &mdash; Taminul Islam, Prapti Roy, Joseph Kalinzi, Khaled R. Ahmed</li>
+              </ul>
             </div>
           </article>
           <article class="slot slot--neuro" data-track="neuro">
             <p class="slot__time">17:00–17:30</p>
             <div class="slot__body">
               <span class="slot__tag">Vision4Neuro</span>
-              <h4>Invited talk IV</h4>
+              <h4>Invited talk: Targol Bakhtiarvand</h4>
+              <p>University of Colorado Colorado Springs. Learning to Forecast Seizures: From Machine Learning to EEG Foundation Models.</p>
             </div>
           </article>
           <article class="slot slot--joint" data-track="joint">
@@ -220,11 +242,11 @@
             <div class="slot__body">
               <span class="slot__tag">Joint</span>
               <h4>Best paper awards and closing remarks</h4>
-              <p>Awards for both tracks and for the OWL challenge.</p>
+              <p>Best paper awards for both tracks. The OWL challenge results are announced in the OWL session.</p>
             </div>
           </article>
         </div>
-        <p class="small muted mt-m">All times are local to the conference venue. The final timetable, with the accepted papers and the speakers in their slots, follows author notification on October 30, 2026.</p>
+        <p class="small muted mt-m">All times are local to the conference venue (Eastern Time). Short papers and extended abstracts are presented in the poster session.</p>
       </div>
     </section>
 
