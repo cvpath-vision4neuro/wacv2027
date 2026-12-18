@@ -636,3 +636,6 @@ details.qa .qa__body > * + * { margin-top: 10px; }
   .card, .slot, .table-wrap, .callout { box-shadow: none; border-color: #ccc; break-inside: avoid; }
   a { text-decoration: none; color: #000; }
 }
+.paper-tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: .72rem; font-weight: 650; vertical-align: 2px; background: var(--brand-soft); color: var(--brand); }
+.paper-tag--cvpath { background: var(--cvpath-soft); color: var(--cvpath); }
+.paper-tag--neuro { background: var(--neuro-soft); color: var(--neuro); }
